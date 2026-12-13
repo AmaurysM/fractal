@@ -82,6 +82,7 @@ export const useSnippet = () => {
   ) => {
     setLoading?.(true);
 
+    
     try {
       const res = await fetch(`/api/snippets`, {
         method: "POST",
